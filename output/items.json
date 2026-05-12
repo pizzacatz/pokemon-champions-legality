@@ -1,0 +1,592 @@
+[
+  {
+    "name": "Abomasite",
+    "id": "abomasite",
+    "desc": "If held by an Abomasnow, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Absolite",
+    "id": "absolite",
+    "desc": "If held by an Absol, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Aerodactylite",
+    "id": "aerodactylite",
+    "desc": "If held by an Aerodactyl, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Aggronite",
+    "id": "aggronite",
+    "desc": "If held by an Aggron, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Alakazite",
+    "id": "alakazite",
+    "desc": "If held by an Alakazam, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Altarianite",
+    "id": "altarianite",
+    "desc": "If held by an Altaria, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Ampharosite",
+    "id": "ampharosite",
+    "desc": "If held by an Ampharos, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Audinite",
+    "id": "audinite",
+    "desc": "If held by an Audino, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Banettite",
+    "id": "banettite",
+    "desc": "If held by a Banette, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Beedrillite",
+    "id": "beedrillite",
+    "desc": "If held by a Beedrill, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Blastoisinite",
+    "id": "blastoisinite",
+    "desc": "If held by a Blastoise, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Cameruptite",
+    "id": "cameruptite",
+    "desc": "If held by a Camerupt, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "chandelurite",
+    "id": "chandelurite",
+    "desc": ""
+  },
+  {
+    "name": "Charizardite X",
+    "id": "charizarditex",
+    "desc": "If held by a Charizard, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Charizardite Y",
+    "id": "charizarditey",
+    "desc": "If held by a Charizard, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "chesnaughtite",
+    "id": "chesnaughtite",
+    "desc": ""
+  },
+  {
+    "name": "chimechite",
+    "id": "chimechite",
+    "desc": ""
+  },
+  {
+    "name": "clefablite",
+    "id": "clefablite",
+    "desc": ""
+  },
+  {
+    "name": "crabominite",
+    "id": "crabominite",
+    "desc": ""
+  },
+  {
+    "name": "delphoxite",
+    "id": "delphoxite",
+    "desc": ""
+  },
+  {
+    "name": "dragoninite",
+    "id": "dragoninite",
+    "desc": ""
+  },
+  {
+    "name": "drampanite",
+    "id": "drampanite",
+    "desc": ""
+  },
+  {
+    "name": "emboarite",
+    "id": "emboarite",
+    "desc": ""
+  },
+  {
+    "name": "excadrite",
+    "id": "excadrite",
+    "desc": ""
+  },
+  {
+    "name": "feraligite",
+    "id": "feraligite",
+    "desc": ""
+  },
+  {
+    "name": "floettite",
+    "id": "floettite",
+    "desc": ""
+  },
+  {
+    "name": "froslassite",
+    "id": "froslassite",
+    "desc": ""
+  },
+  {
+    "name": "Galladite",
+    "id": "galladite",
+    "desc": "If held by a Gallade, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Garchompite",
+    "id": "garchompite",
+    "desc": "If held by a Garchomp, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Gardevoirite",
+    "id": "gardevoirite",
+    "desc": "If held by a Gardevoir, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Gengarite",
+    "id": "gengarite",
+    "desc": "If held by a Gengar, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Glalitite",
+    "id": "glalitite",
+    "desc": "If held by a Glalie, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "glimmoranite",
+    "id": "glimmoranite",
+    "desc": ""
+  },
+  {
+    "name": "golurkite",
+    "id": "golurkite",
+    "desc": ""
+  },
+  {
+    "name": "greninjite",
+    "id": "greninjite",
+    "desc": ""
+  },
+  {
+    "name": "Gyaradosite",
+    "id": "gyaradosite",
+    "desc": "If held by a Gyarados, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "hawluchanite",
+    "id": "hawluchanite",
+    "desc": ""
+  },
+  {
+    "name": "Heracronite",
+    "id": "heracronite",
+    "desc": "If held by a Heracross, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Houndoominite",
+    "id": "houndoominite",
+    "desc": "If held by a Houndoom, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Kangaskhanite",
+    "id": "kangaskhanite",
+    "desc": "If held by a Kangaskhan, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Lopunnite",
+    "id": "lopunnite",
+    "desc": "If held by a Lopunny, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Lucarionite",
+    "id": "lucarionite",
+    "desc": "If held by a Lucario, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Manectite",
+    "id": "manectite",
+    "desc": "If held by a Manectric, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Medichamite",
+    "id": "medichamite",
+    "desc": "If held by a Medicham, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "meganiumite",
+    "id": "meganiumite",
+    "desc": ""
+  },
+  {
+    "name": "meowsticite",
+    "id": "meowsticite",
+    "desc": ""
+  },
+  {
+    "name": "Pidgeotite",
+    "id": "pidgeotite",
+    "desc": "If held by a Pidgeot, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Pinsirite",
+    "id": "pinsirite",
+    "desc": "If held by a Pinsir, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Sablenite",
+    "id": "sablenite",
+    "desc": "If held by a Sableye, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Scizorite",
+    "id": "scizorite",
+    "desc": "If held by a Scizor, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "scovillainite",
+    "id": "scovillainite",
+    "desc": ""
+  },
+  {
+    "name": "Sharpedonite",
+    "id": "sharpedonite",
+    "desc": "If held by a Sharpedo, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "skarmorite",
+    "id": "skarmorite",
+    "desc": ""
+  },
+  {
+    "name": "Slowbronite",
+    "id": "slowbronite",
+    "desc": ""
+  },
+  {
+    "name": "Spell Tag",
+    "id": "spelltag",
+    "desc": "Holder's Ghost-type attacks have 1.2x power."
+  },
+  {
+    "name": "starminite",
+    "id": "starminite",
+    "desc": ""
+  },
+  {
+    "name": "Steelixite",
+    "id": "steelixite",
+    "desc": "If held by a Steelix, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Tyranitarite",
+    "id": "tyranitarite",
+    "desc": "If held by a Tyranitar, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "Venusaurite",
+    "id": "venusaurite",
+    "desc": "If held by a Venusaur, this item allows it to Mega Evolve in battle."
+  },
+  {
+    "name": "victreebelite",
+    "id": "victreebelite",
+    "desc": ""
+  },
+  {
+    "name": "White Herb",
+    "id": "whiteherb",
+    "desc": "Restores all lowered stat stages to 0 when one is less than 0. Single use."
+  },
+  {
+    "name": "Aspear Berry",
+    "id": "aspearberry",
+    "desc": "Holder is cured if it is frozen. Single use."
+  },
+  {
+    "name": "Babiri Berry",
+    "id": "babiriberry",
+    "desc": "Halves damage taken from a supereffective Steel-type attack. Single use."
+  },
+  {
+    "name": "Black Belt",
+    "id": "blackbelt",
+    "desc": "Holder's Fighting-type attacks have 1.2x power."
+  },
+  {
+    "name": "Black Glasses",
+    "id": "blackglasses",
+    "desc": "Holder's Dark-type attacks have 1.2x power."
+  },
+  {
+    "name": "Bright Powder",
+    "id": "brightpowder",
+    "desc": "The accuracy of attacks against the holder is 0.9x."
+  },
+  {
+    "name": "Charcoal",
+    "id": "charcoal",
+    "desc": "Holder's Fire-type attacks have 1.2x power."
+  },
+  {
+    "name": "Charti Berry",
+    "id": "chartiberry",
+    "desc": "Halves damage taken from a supereffective Rock-type attack. Single use."
+  },
+  {
+    "name": "Cheri Berry",
+    "id": "cheriberry",
+    "desc": "Holder cures itself if it is paralyzed. Single use."
+  },
+  {
+    "name": "Cherish Ball",
+    "id": "cherishball",
+    "desc": "A rare Poke Ball that has been crafted to commemorate an occasion."
+  },
+  {
+    "name": "Chesto Berry",
+    "id": "chestoberry",
+    "desc": "Holder wakes up if it is asleep. Single use."
+  },
+  {
+    "name": "Chilan Berry",
+    "id": "chilanberry",
+    "desc": "Halves damage taken from a Normal-type attack. Single use."
+  },
+  {
+    "name": "Choice Scarf",
+    "id": "choicescarf",
+    "desc": "Holder's Speed is 1.5x, but it can only select the first move it executes."
+  },
+  {
+    "name": "Chople Berry",
+    "id": "chopleberry",
+    "desc": "Halves damage taken from a supereffective Fighting-type attack. Single use."
+  },
+  {
+    "name": "Coba Berry",
+    "id": "cobaberry",
+    "desc": "Halves damage taken from a supereffective Flying-type attack. Single use."
+  },
+  {
+    "name": "Colbur Berry",
+    "id": "colburberry",
+    "desc": "Halves damage taken from a supereffective Dark-type attack. Single use."
+  },
+  {
+    "name": "Dragon Fang",
+    "id": "dragonfang",
+    "desc": "Holder's Dragon-type attacks have 1.2x power."
+  },
+  {
+    "name": "Fairy Feather",
+    "id": "fairyfeather",
+    "desc": "Holder's Fairy-type attacks have 1.2x power."
+  },
+  {
+    "name": "Focus Band",
+    "id": "focusband",
+    "desc": "Holder has a 10% chance to survive an attack that would KO it with 1 HP."
+  },
+  {
+    "name": "Focus Sash",
+    "id": "focussash",
+    "desc": "If holder's HP is full, will survive an attack that would KO it with 1 HP. Single use."
+  },
+  {
+    "name": "Haban Berry",
+    "id": "habanberry",
+    "desc": "Halves damage taken from a supereffective Dragon-type attack. Single use."
+  },
+  {
+    "name": "Hard Stone",
+    "id": "hardstone",
+    "desc": "Holder's Rock-type attacks have 1.2x power."
+  },
+  {
+    "name": "Kasib Berry",
+    "id": "kasibberry",
+    "desc": "Halves damage taken from a supereffective Ghost-type attack. Single use."
+  },
+  {
+    "name": "Kebia Berry",
+    "id": "kebiaberry",
+    "desc": "Halves damage taken from a supereffective Poison-type attack. Single use."
+  },
+  {
+    "name": "King's Rock",
+    "id": "kingsrock",
+    "desc": "Holder's attacks without a chance to make the target flinch gain a 10% chance to make the target flinch. Evolves Poliwhirl into Politoed and Slowpoke into Slowking when traded."
+  },
+  {
+    "name": "Leftovers",
+    "id": "leftovers",
+    "desc": "At the end of every turn, holder restores 1/16 of its max HP."
+  },
+  {
+    "name": "Leppa Berry",
+    "id": "leppaberry",
+    "desc": "Restores 10 PP to the first of the holder's moves to reach 0 PP. Single use."
+  },
+  {
+    "name": "Light Ball",
+    "id": "lightball",
+    "desc": "If held by a Pikachu, its Attack and Sp. Atk are doubled."
+  },
+  {
+    "name": "Lum Berry",
+    "id": "lumberry",
+    "desc": "Holder cures itself if it has a non-volatile status or is confused. Single use."
+  },
+  {
+    "name": "Magnet",
+    "id": "magnet",
+    "desc": "Holder's Electric-type attacks have 1.2x power."
+  },
+  {
+    "name": "Mental Herb",
+    "id": "mentalherb",
+    "desc": "Cures holder of Attract, Disable, Encore, Heal Block, Taunt, Torment. Single use."
+  },
+  {
+    "name": "Metal Coat",
+    "id": "metalcoat",
+    "desc": "Holder's Steel-type attacks have 1.2x power. Evolves Onix into Steelix and Scyther into Scizor when traded."
+  },
+  {
+    "name": "Miracle Seed",
+    "id": "miracleseed",
+    "desc": "Holder's Grass-type attacks have 1.2x power."
+  },
+  {
+    "name": "Mystic Water",
+    "id": "mysticwater",
+    "desc": "Holder's Water-type attacks have 1.2x power."
+  },
+  {
+    "name": "Never-Melt Ice",
+    "id": "nevermeltice",
+    "desc": "Holder's Ice-type attacks have 1.2x power."
+  },
+  {
+    "name": "Occa Berry",
+    "id": "occaberry",
+    "desc": "Halves damage taken from a supereffective Fire-type attack. Single use."
+  },
+  {
+    "name": "Oran Berry",
+    "id": "oranberry",
+    "desc": "Restores 10 HP when at 1/2 max HP or less. Single use."
+  },
+  {
+    "name": "Passho Berry",
+    "id": "passhoberry",
+    "desc": "Halves damage taken from a supereffective Water-type attack. Single use."
+  },
+  {
+    "name": "Payapa Berry",
+    "id": "payapaberry",
+    "desc": "Halves damage taken from a supereffective Psychic-type attack. Single use."
+  },
+  {
+    "name": "Pecha Berry",
+    "id": "pechaberry",
+    "desc": "Holder is cured if it is poisoned. Single use."
+  },
+  {
+    "name": "Persim Berry",
+    "id": "persimberry",
+    "desc": "Holder is cured if it is confused. Single use."
+  },
+  {
+    "name": "Poison Barb",
+    "id": "poisonbarb",
+    "desc": "Holder's Poison-type attacks have 1.2x power."
+  },
+  {
+    "name": "Quick Claw",
+    "id": "quickclaw",
+    "desc": "Each turn, holder has a 20% chance to move first in its priority bracket."
+  },
+  {
+    "name": "Rawst Berry",
+    "id": "rawstberry",
+    "desc": "Holder is cured if it is burned. Single use."
+  },
+  {
+    "name": "Rindo Berry",
+    "id": "rindoberry",
+    "desc": "Halves damage taken from a supereffective Grass-type attack. Single use."
+  },
+  {
+    "name": "Roseli Berry",
+    "id": "roseliberry",
+    "desc": "Halves damage taken from a supereffective Fairy-type attack. Single use."
+  },
+  {
+    "name": "Scope Lens",
+    "id": "scopelens",
+    "desc": "Holder's critical hit ratio is raised by 1 stage."
+  },
+  {
+    "name": "Sharp Beak",
+    "id": "sharpbeak",
+    "desc": "Holder's Flying-type attacks have 1.2x power."
+  },
+  {
+    "name": "Shell Bell",
+    "id": "shellbell",
+    "desc": "After an attack, holder gains 1/8 of the damage in HP dealt to other Pokemon."
+  },
+  {
+    "name": "Shuca Berry",
+    "id": "shucaberry",
+    "desc": "Halves damage taken from a supereffective Ground-type attack. Single use."
+  },
+  {
+    "name": "Silk Scarf",
+    "id": "silkscarf",
+    "desc": "Holder's Normal-type attacks have 1.2x power."
+  },
+  {
+    "name": "Silver Powder",
+    "id": "silverpowder",
+    "desc": "Holder's Bug-type attacks have 1.2x power."
+  },
+  {
+    "name": "Sitrus Berry",
+    "id": "sitrusberry",
+    "desc": "Restores 1/4 max HP when at 1/2 max HP or less. Single use."
+  },
+  {
+    "name": "Soft Sand",
+    "id": "softsand",
+    "desc": "Holder's Ground-type attacks have 1.2x power."
+  },
+  {
+    "name": "Tanga Berry",
+    "id": "tangaberry",
+    "desc": "Halves damage taken from a supereffective Bug-type attack. Single use."
+  },
+  {
+    "name": "Twisted Spoon",
+    "id": "twistedspoon",
+    "desc": "Holder's Psychic-type attacks have 1.2x power."
+  },
+  {
+    "name": "Wacan Berry",
+    "id": "wacanberry",
+    "desc": "Halves damage taken from a supereffective Electric-type attack. Single use."
+  },
+  {
+    "name": "Yache Berry",
+    "id": "yacheberry",
+    "desc": "Halves damage taken from a supereffective Ice-type attack. Single use."
+  }
+]

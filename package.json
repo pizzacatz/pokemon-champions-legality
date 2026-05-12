@@ -1,0 +1,23 @@
+{
+  "name": "pokemon-champions-legality",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "setup": "if [ ! -d \"showdown_repo\" ]; then git clone --depth 1 https://github.com/smogon/pokemon-showdown.git showdown_repo; fi && mkdir -p node_modules/pokemon-showdown/dist/data/mods/champions && npx esbuild showdown_repo/data/mods/champions/*.ts --outdir=node_modules/pokemon-showdown/dist/data/mods/champions --format=cjs --platform=node",
+    "start": "node extract.cjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^25.7.0",
+    "pokemon-showdown": "^0.11.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
